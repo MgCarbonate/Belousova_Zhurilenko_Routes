@@ -1,0 +1,81 @@
+.Mail{
+    background-color: #F3F5F4;
+    width: 100%;
+    padding: 80px 0 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Bel{
+    width: 1180px;
+    height: 196px;
+    background-color: white;
+    border-radius: 6px;
+    padding: 40px 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 64px;
+}
+
+.Actyal{
+    font-size: 18px;
+    font-family: 'Nunito Sans';
+    font-weight: 400;
+    color: #F2BE22;
+    margin-bottom: 8px;
+}
+
+.Poluch{
+    font-size: 26px;
+    font-family: 'Nunito Sans';
+    font-weight: 800;
+}
+
+.Vvedi{
+    font-size: 16px;
+    font-family: 'Nunito Sans';
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.Durka{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 8px;
+}
+
+.Name{
+    width: 250px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F3F5F4;
+    font-size: 14px;
+    font-family: 'Nunito Sans';
+    font-weight: 300;
+    border-radius: 4px;
+}
+
+.Podpis{
+    width: 240px;
+    height: 44px;
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    background-color: #1A3E3E;
+    font-size: 16px;
+    font-family: 'Nunito Sans';
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+}
+
+.Avto{
+    font-size: 14px;
+    font-family: 'Nunito Sans';
+    font-weight: 600;
+}
